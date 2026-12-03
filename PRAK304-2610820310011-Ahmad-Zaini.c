@@ -1,28 +1,19 @@
 #include <stdio.h>
-
-int main(){
-
+int main() {
     int input;
     scanf("%d", &input);
-
-    if(input == 0){
+    if (input == 0) {
         printf("Nol");
-    }
-    else if(input > 0 && input < 10){
+    } else if (input > 0 && input < 10) {
         printf("Satuan");
-    }
-    else if (input == 10){
+    } else if (input == 10) {
         printf("Puluhan");
-    }
-    else if(input > 10 && input < 20){
+    } else if (input > 10 && input < 20) {
         printf("Belasan");
-    }
-    else if(input >= 20 && input < 99){
+    } else if (input >= 20 && input < 100) {
         printf("Puluhan");
-    }
-    else{
+    } else {
         printf("Anda Menginput Melebihi Limit Bilangan");
     }
-
     return 0;
 }
